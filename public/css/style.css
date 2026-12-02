@@ -6202,17 +6202,17 @@ html[data-theme="dark"] body {
 }
 
 .social-channel-icon-wrap {
-    width: 60px;
-    height: 60px;
+    width: 72px;
+    height: 72px;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 .social-channel-img {
-    width: 56px;
-    height: 56px;
+    width: 68px;
+    height: 68px;
     display: block;
     object-fit: contain;
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));

@@ -419,6 +419,11 @@ Whenever working on this codebase, **any AI agent must respect the following rul
 | `6f14f29` | Add pixel art Steam icon, update Instagram to new logo, and add minimal YouTube pixel icon |
 | `e32455e` | Fix pixel jitter/shimmering during hover by removing fractional scale transition, remove nearest-neighbor distortion, make YouTube background transparent |
 
+### Session 6 — 2026-12-02 (New Discord & YouTube Icons + Larger Social Icons)
+| Commit | Description |
+|--------|-------------|
+| `ae066e1` | Replace Discord and YouTube icons with Discord New 2 and MinimalYouTubeIcon 2, and enlarge social channel icons from 56px to 68px (72px container) |
+
 ### Template for Future Entries
 ```
 ### Session N — YYYY-MM-DD (Brief Topic)
@@ -428,4 +433,4 @@ Whenever working on this codebase, **any AI agent must respect the following rul
 ```
 
 ---
-*Document prepared for seamless handoff to any AI agent or software engineer. Last updated: 2026-11-19.*
+*Document prepared for seamless handoff to any AI agent or software engineer. Last updated: 2026-12-02.*
