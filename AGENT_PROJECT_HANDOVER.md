@@ -425,7 +425,8 @@ Whenever working on this codebase, **any AI agent must respect the following rul
 | `21cab47` | Replace Discord and YouTube icons with Discord New 2 and MinimalYouTubeIcon 2, and enlarge social channel icons from 56px to 68px (72px container) |
 | `e76cf9c` | Design custom minimalist 32x32 pixel-art logos for YouTube (red gradient tile + white play cutout) and Discord (blurple gradient tile + white Clyde silhouette) matching Steam/Instagram/Itch.io style |
 | `db43d8b` | Apply CRT scanline effect to custom 32x32 YouTube logo and integrate Discord New 3 (minimalist white Clyde on blurple gradient) |
-| `8ad1c1d` | Test and update Discord social icon with shaded 32x32 pixel-art Clyde version |
+| `611ea2d` | Test and update Discord social icon with shaded 32x32 pixel-art Clyde version |
+| `c809104` | Center Discord 32x32 pixel-art logo symmetrically and add ultra-subtle stepped blurple background gradient |
 
 ### Template for Future Entries
 ```
