@@ -422,7 +422,8 @@ Whenever working on this codebase, **any AI agent must respect the following rul
 ### Session 6 — 2026-12-02 (New Discord & YouTube Icons + Larger Social Icons)
 | Commit | Description |
 |--------|-------------|
-| `ae066e1` | Replace Discord and YouTube icons with Discord New 2 and MinimalYouTubeIcon 2, and enlarge social channel icons from 56px to 68px (72px container) |
+| `21cab47` | Replace Discord and YouTube icons with Discord New 2 and MinimalYouTubeIcon 2, and enlarge social channel icons from 56px to 68px (72px container) |
+| `fb8839a` | Design custom minimalist 32x32 pixel-art logos for YouTube (red gradient tile + white play cutout) and Discord (blurple gradient tile + white Clyde silhouette) matching Steam/Instagram/Itch.io style |
 
 ### Template for Future Entries
 ```
