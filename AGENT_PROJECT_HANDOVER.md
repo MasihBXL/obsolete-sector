@@ -426,7 +426,8 @@ Whenever working on this codebase, **any AI agent must respect the following rul
 | `e76cf9c` | Design custom minimalist 32x32 pixel-art logos for YouTube (red gradient tile + white play cutout) and Discord (blurple gradient tile + white Clyde silhouette) matching Steam/Instagram/Itch.io style |
 | `db43d8b` | Apply CRT scanline effect to custom 32x32 YouTube logo and integrate Discord New 3 (minimalist white Clyde on blurple gradient) |
 | `611ea2d` | Test and update Discord social icon with shaded 32x32 pixel-art Clyde version |
-| `c809104` | Center Discord 32x32 pixel-art logo symmetrically and add ultra-subtle stepped blurple background gradient |
+| `d284c8a` | Center Discord 32x32 pixel-art logo symmetrically and add ultra-subtle stepped blurple background gradient |
+| `0c85ef4` | Export and integrate user's tweaked Discord_Centered.aseprite (refined ear proportions) at 640x640 |
 
 ### Template for Future Entries
 ```
