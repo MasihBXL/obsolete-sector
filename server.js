@@ -1724,14 +1724,14 @@ app.get('/api/socials', (req, res) => {
 // 2. Update Social Profiles Links
 app.put('/api/socials/profiles', requireAdmin, (req, res) => {
     try {
-        const { youtube, tiktok, instagram, discord, twitter, steam } = req.body;
+        const { youtube, tiktok, instagram, discord, itch, steam } = req.body;
         const socials = getSocials();
         socials.profiles = {
             youtube: youtube ? youtube.trim() : (socials.profiles.youtube || ''),
             tiktok: tiktok ? tiktok.trim() : (socials.profiles.tiktok || ''),
             instagram: instagram ? instagram.trim() : (socials.profiles.instagram || ''),
             discord: discord ? discord.trim() : (socials.profiles.discord || ''),
-            twitter: twitter ? twitter.trim() : (socials.profiles.twitter || ''),
+            itch: itch ? itch.trim() : (socials.profiles.itch || ''),
             steam: steam ? steam.trim() : (socials.profiles.steam || '')
         };
         saveSocials(socials);

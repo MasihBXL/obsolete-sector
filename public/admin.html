@@ -3,17 +3,17 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TERMINAL UPLOAD // Admin Archive Control</title>
+    <title>MOPTAM // Admin Panel</title>
     <link rel="stylesheet" href="/css/style.css">
     <link rel="stylesheet" href="/css/admin.css">
-    <link rel="icon" href="/assets/badges/badge_horror.svg" type="image/svg+xml">
+    <link rel="icon" href="/assets/badges/favicon_moptam.png" type="image/png">
 </head>
 <body class="admin-body">
     <!-- Windows 98 / XP Header Titlebar -->
     <div class="win-titlebar" style="border-radius: 0;">
         <div class="win-titlebar-left">
             <span class="win-titlebar-icon">🔒</span>
-            <span>MOPTAM_ADMIN_CONSOLE.EXE - Windows Security Administration</span>
+            <span>MOPTAM Admin Panel</span>
         </div>
         <div class="win-titlebar-buttons">
             <a href="/" class="win-btn-control" style="text-decoration: none; color: inherit;" title="Exit to Website">&times;</a>
@@ -25,10 +25,10 @@
         <div style="display: flex; align-items: center; gap: 14px;">
             <a href="/" class="win98-btn">&larr; BACK TO HOMEPAGE</a>
             <span style="color: #475569;">|</span>
-            <span class="admin-logo">ARCHIVE CONTROL TERMINAL</span>
+            <span class="admin-logo">MOPTAM ADMIN PANEL</span>
         </div>
         <div style="display: flex; align-items: center; gap: 14px;">
-            <button id="adminLogoutBtn" class="win98-btn" style="display: none; background: #611818; color: #fff;">TERMINATE SESSION</button>
+            <button id="adminLogoutBtn" class="win98-btn" style="display: none; background: #611818; color: #fff;">LOG OUT</button>
         </div>
     </header>
 
@@ -36,11 +36,11 @@
 
         <!-- LOGIN PANEL -->
         <div id="loginSection" class="login-panel">
-            <h2>ACCESS AUTHORIZATION</h2>
-            <p class="login-desc">Enter terminal security passcode to unlock game uploads &amp; database controls.</p>
+            <h2>ADMIN LOGIN</h2>
+            <p class="login-desc">Enter admin password to manage games, art, devlogs, and site settings.</p>
             <form id="loginForm">
                 <div class="form-group">
-                    <label class="form-label" for="loginPassword">SECURITY PASSCODE</label>
+                    <label class="form-label" for="loginPassword">ADMIN PASSWORD</label>
                     <input type="password" id="loginPassword" class="form-input" placeholder="Default passcode: 1986" required autofocus>
                     <small style="color: #64748b; font-size: 11px; margin-top: 4px; display: block;">Default Code: <strong>1986</strong></small>
                 </div>
@@ -57,11 +57,11 @@
             <!-- Quick Stats Bar -->
             <div style="display: flex; gap: 16px; margin-bottom: 24px; flex-wrap: wrap;">
                 <div style="flex: 1; background: #111419; border: 1px solid #28303c; padding: 14px 20px;">
-                    <div style="font-size: 11px; color: #64748b; text-transform: uppercase;">INDEXED GAMES</div>
+                    <div style="font-size: 11px; color: #64748b; text-transform: uppercase;">TOTAL GAMES</div>
                     <div id="statTotalGames" style="font-size: 28px; font-family: 'VT323', monospace; color: #38bdf8;">0</div>
                 </div>
                 <div style="flex: 1; background: #111419; border: 1px solid #28303c; padding: 14px 20px;">
-                    <div style="font-size: 11px; color: #64748b; text-transform: uppercase;">TOTAL DOWNLOAD ACQUISITIONS</div>
+                    <div style="font-size: 11px; color: #64748b; text-transform: uppercase;">TOTAL DOWNLOADS</div>
                     <div id="statTotalDownloads" style="font-size: 28px; font-family: 'VT323', monospace; color: #4ade80;">0</div>
                 </div>
                 <div style="flex: 1; background: #111419; border: 1px solid #28303c; padding: 14px 20px;">
@@ -69,8 +69,8 @@
                     <div id="statTotalUsers" style="font-size: 28px; font-family: 'VT323', monospace; color: #f59e0b;">0</div>
                 </div>
                 <div style="flex: 1; background: #111419; border: 1px solid #28303c; padding: 14px 20px;">
-                    <div style="font-size: 11px; color: #64748b; text-transform: uppercase;">SERVER PROTOCOL</div>
-                    <div style="font-size: 28px; font-family: 'VT323', monospace; color: #ff5252;">ONLINE // RW</div>
+                    <div style="font-size: 11px; color: #64748b; text-transform: uppercase;">SERVER STATUS</div>
+                    <div style="font-size: 28px; font-family: 'VT323', monospace; color: #ff5252;">ONLINE</div>
                 </div>
             </div>
 
@@ -318,7 +318,7 @@
                                 </div>
                                 <div class="form-group form-col">
                                     <label class="form-label" for="devlogTwitterUrl">🐦 X / Twitter Dispatch URL:</label>
-                                    <input type="url" id="devlogTwitterUrl" class="form-input" placeholder="https://x.com/...">
+                                    <input type="url" id="devlogTwitterUrl" class="form-input" placeholder="https://moptam.itch.io/...">
                                 </div>
                             </div>
                             <div class="form-row" style="margin-bottom: 10px;">
@@ -339,7 +339,7 @@
 
                         <div id="devlogStatus" style="font-size: 12px; margin-bottom: 12px; font-weight: bold;"></div>
                         <button type="submit" class="btn-primary" id="btnSubmitDevlog" style="padding: 10px 24px; font-weight: bold;">
-                            + TRANSMIT DEVLOG DISPATCH
+                            + PUBLISH DEVLOG
                         </button>
                     </form>
                 </div>
@@ -501,7 +501,7 @@
                         <div class="form-row">
                             <div class="form-group form-col">
                                 <label class="form-label" for="profTwitter">🐦 X / Twitter Profile URL:</label>
-                                <input type="url" id="profTwitter" class="form-input" placeholder="https://x.com/moptam_dev">
+                                <input type="url" id="profItch" class="form-input" placeholder="https://moptam.itch.io">
                             </div>
                             <div class="form-group form-col">
                                 <label class="form-label" for="profSteam">🎮 Steam Developer / Store Hub:</label>

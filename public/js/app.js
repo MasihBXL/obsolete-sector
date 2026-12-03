@@ -3551,6 +3551,44 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // Press Kit Modal Logic
+    const pressKitModal = document.getElementById('pressKitModal');
+    const openPressKitBtn = document.getElementById('openPressKitBtn');
+    const pressKitModalCloseX = document.getElementById('pressKitModalCloseX');
+    const pressKitModalCloseBtn = document.getElementById('pressKitModalCloseBtn');
+    const copyPressBioBtn = document.getElementById('copyPressBioBtn');
+    const pressKitBioText = document.getElementById('pressKitBioText');
+
+    function closePressKitModal() {
+        if (pressKitModal) pressKitModal.classList.remove('open');
+    }
+
+    if (openPressKitBtn && pressKitModal) {
+        openPressKitBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            pressKitModal.classList.add('open');
+            if (window.soundEngine) window.soundEngine.playSelect();
+        });
+    }
+    if (pressKitModalCloseX) pressKitModalCloseX.addEventListener('click', closePressKitModal);
+    if (pressKitModalCloseBtn) pressKitModalCloseBtn.addEventListener('click', closePressKitModal);
+    if (pressKitModal) {
+        pressKitModal.addEventListener('click', (e) => {
+            if (e.target === pressKitModal) closePressKitModal();
+        });
+    }
+    if (copyPressBioBtn && pressKitBioText) {
+        copyPressBioBtn.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(pressKitBioText.textContent.trim());
+                const orig = copyPressBioBtn.textContent;
+                copyPressBioBtn.textContent = '? COPIED!';
+                if (window.soundEngine) window.soundEngine.playSelect();
+                setTimeout(() => { copyPressBioBtn.textContent = orig; }, 1800);
+            } catch (_) {}
+        });
+    }
+
     // ========================================================================
     // INITIALIZATION
     // ========================================================================

@@ -598,7 +598,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const profTiktok = document.getElementById('profTiktok');
         const profInstagram = document.getElementById('profInstagram');
         const profDiscord = document.getElementById('profDiscord');
-        const profTwitter = document.getElementById('profTwitter');
+        const profItch = document.getElementById('profItch');
         const profSteam = document.getElementById('profSteam');
 
         const longVideosList = document.getElementById('adminLongVideosList');
@@ -615,7 +615,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (profTiktok) profTiktok.value = data.profiles.tiktok || '';
                 if (profInstagram) profInstagram.value = data.profiles.instagram || '';
                 if (profDiscord) profDiscord.value = data.profiles.discord || '';
-                if (profTwitter) profTwitter.value = data.profiles.twitter || '';
+                if (profItch) profItch.value = data.profiles.itch || data.profiles.itchio || '';
                 if (profSteam) profSteam.value = data.profiles.steam || '';
             }
 
@@ -752,7 +752,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         tiktok: document.getElementById('profTiktok').value,
                         instagram: document.getElementById('profInstagram').value,
                         discord: document.getElementById('profDiscord').value,
-                        twitter: document.getElementById('profTwitter').value,
+                        itch: document.getElementById('profItch').value,
                         steam: document.getElementById('profSteam').value
                     })
                 });

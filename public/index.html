@@ -5,8 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hello, I am MOPTAM // Personal Creative Hub &amp; Games Archive</title>
     <meta name="description" content="Personal creative hub, experimental indie games, analog audio design, 3D art gallery, and game archive by MOPTAM.">
+    <meta property="og:title" content="Hello, I am MOPTAM // Personal Creative Hub &amp; Games Archive">
+    <meta property="og:description" content="Experimental indie games, tactile sound design, retro 3D art, and developer logs by MOPTAM.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/assets/images/cover_chamber.svg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="/css/style.css">
-    <link rel="icon" href="/assets/badges/badge_horror.svg" type="image/svg+xml">
+    <link rel="icon" href="/assets/badges/favicon_moptam.png" type="image/png">
 </head>
 <body>
     <!-- CRT Scanlines Overlay -->
@@ -665,16 +670,11 @@
                                 </div>
                                 <div class="player-stream-links">
                                     <a id="playerSoundCloudLink" href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" class="btn-pixel player-stream-btn player-stream-soundcloud" title="Listen on SoundCloud">
-                                        <svg class="retro-stream-icon" viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
-                                            <path d="M1.5 13.5h1.5v4.5H1.5zm2.5-3h1.5v7.5H4zm2.5-2.5h1.5v10H6.5zm2.5-1.5h1.5v11.5H9zm2.5.5h1.5v11h-1.5zm5.5-1.5c-.3 0-.6.1-.9.2C18.2 3.6 16.3 2 14 2c-.3 0-.6 0-.9.1v15.4c.3 0 .6 0 .9 0 2.8 0 5-2.2 5-5 0-2.5-1.8-4.5-4.2-4.9.4-.7 1.2-1.1 2.2-1.1 1.7 0 3 1.3 3 3 0 .2 0 .4-.1.6 1.2.5 2.1 1.8 2.1 3.4 0 2.2-1.8 4-4 4h-2v-2h2c1.1 0 2-.9 2-2s-.9-2-2-2h-1v-1c0-1.7-1.3-3-3-3s-3 1.3-3 3v5.5H14c-1.7 0-3-1.3-3-3s1.3-3 3-3c.4 0 .7.1 1 .2V5.1c.3-.1.7-.1 1-.1 1.7 0 3.2 1.1 3.7 2.7.4-.1.8-.2 1.3-.2z"/>
-                                        </svg>
+                                        <img src="/assets/badges/social_soundcloud.png" alt="SoundCloud" style="width: 18px; height: 18px; object-fit: contain; display: block;">
                                         <span>SOUNDCLOUD</span>
                                     </a>
                                     <a id="playerSpotifyLink" href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="btn-pixel player-stream-btn player-stream-spotify" title="Listen on Spotify">
-                                        <svg class="retro-stream-icon" viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
-                                            <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
-                                            <path d="M7 9c3-1 7-1 10 .8M8 12c2.5-.7 5.5-.7 8 .6M9 15c2-.5 4.5-.5 6.5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                                        </svg>
+                                        <img src="/assets/badges/social_spotify.png" alt="Spotify" style="width: 18px; height: 18px; object-fit: contain; display: block;">
                                         <span>SPOTIFY</span>
                                     </a>
                                 </div>
@@ -853,6 +853,8 @@
                             <a href="#updates" class="importantlink">Devlogs</a>
                             <span class="sep">&bull;</span>
                             <a href="#guestbook" class="importantlink">Guestbook</a>
+                            <span class="sep">&bull;</span>
+                            <a href="#" id="openPressKitBtn" class="importantlink">Press Kit</a>
                             <span class="sep">&bull;</span>
                             <a href="#" class="open-terminal-btn">Terminal [~]</a>
                         </div>
@@ -1410,6 +1412,47 @@
                     <button type="button" id="profileModalDoneBtn" class="btn-pixel">
                         CLOSE PROFILE
                     </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRESS KIT MODAL -->
+    <div id="pressKitModal" class="modal-backdrop">
+        <div class="modal-window" style="max-width: 620px; width: 94%;">
+            <div class="xp-titlebar" style="margin: -2px -2px 0 -2px;">
+                <div class="xp-titlebar-left">
+                    <span>📰</span>
+                    <span>MOPTAM // PRESS &amp; CREATOR KIT</span>
+                </div>
+                <div class="xp-titlebar-controls">
+                    <button class="xp-ctrl-btn xp-btn-close" id="pressKitModalCloseX">&times;</button>
+                </div>
+            </div>
+            <div class="modal-body" style="padding: 18px;">
+                <p style="font-size: 12.5px; color: var(--text-dim); margin: 0 0 14px 0;">
+                    Quick assets, logos, and bio for YouTubers, streamers, and press coverage.
+                </p>
+
+                <div class="content-box" style="padding: 12px; margin-bottom: 14px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                        <strong style="font-family: var(--font-title); font-size: 16px; color: var(--link-color);">OFFICIAL BIO</strong>
+                        <button type="button" id="copyPressBioBtn" class="btn-pixel" style="font-size: 11px; padding: 3px 10px;">📋 COPY BIO</button>
+                    </div>
+                    <p id="pressKitBioText" style="margin: 0; font-size: 12px; line-height: 1.5; color: var(--text-primary);">MOPTAM is an independent game developer, tactile sound designer, and low-poly 3D artist crafting atmospheric analog-horror experiences and retro desktop worlds.</p>
+                </div>
+
+                <div class="content-box" style="padding: 12px; margin-bottom: 14px;">
+                    <strong style="font-family: var(--font-title); font-size: 16px; color: var(--link-color); display: block; margin-bottom: 8px;">DOWNLOADABLE BRAND ASSETS</strong>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px;">
+                        <a href="/assets/badges/favicon_moptam.png" download="moptam_logo_icon.png" class="btn-pixel" style="justify-content: center; text-decoration: none; font-size: 11px;">🖥️ MOPTAM Icon (PNG)</a>
+                        <a href="/assets/images/cover_chamber.svg" download="chamber_protocol_cover.svg" class="btn-pixel" style="justify-content: center; text-decoration: none; font-size: 11px;">🎮 Chamber Cover</a>
+                        <a href="/assets/images/cover_signal.svg" download="null_signal_cover.svg" class="btn-pixel" style="justify-content: center; text-decoration: none; font-size: 11px;">📻 Null Signal Cover</a>
+                    </div>
+                </div>
+
+                <div style="display: flex; justify-content: flex-end; gap: 8px;">
+                    <button type="button" class="btn-pixel" id="pressKitModalCloseBtn">CLOSE</button>
                 </div>
             </div>
         </div>

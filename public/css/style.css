@@ -6385,8 +6385,8 @@ html[data-theme="dark"] body {
 }
 
 .art-asset-download-btn {
-    background: linear-gradient(180deg, #ff6b6b 0%, #fa5c5c 50%, #e04545 100%);
-    border: 1px solid #c0392b;
+    background: linear-gradient(180deg, #439b28 0%, #2f7d18 55%, #236411 100%);
+    border: 1px solid #194d0c;
     border-radius: 3px;
     color: #ffffff !important;
     text-decoration: none !important;
@@ -6397,14 +6397,14 @@ html[data-theme="dark"] body {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    box-shadow: 0 2px 6px rgba(250, 92, 92, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    box-shadow: 0 2px 5px rgba(35, 100, 17, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.4);
     transition: all 0.15s ease;
     cursor: pointer;
 }
 
 .art-asset-download-btn:hover {
-    background: linear-gradient(180deg, #ff7e7e 0%, #ff6b6b 50%, #fa5c5c 100%);
-    box-shadow: 0 4px 14px rgba(250, 92, 92, 0.6), inset 0 1px 0 #ffffff;
+    background: linear-gradient(180deg, #4fb230 0%, #38911e 55%, #2a7615 100%);
+    box-shadow: 0 3px 10px rgba(35, 100, 17, 0.45), inset 0 1px 0 #ffffff;
     transform: translateY(-1px);
 }
 
