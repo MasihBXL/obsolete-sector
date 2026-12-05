@@ -429,7 +429,8 @@ Whenever working on this codebase, **any AI agent must respect the following rul
 | `d284c8a` | Center Discord 32x32 pixel-art logo symmetrically and add ultra-subtle stepped blurple background gradient |
 | `f2baa0f` | Export and integrate user's tweaked Discord_Centered.aseprite (refined ear proportions) at 640x640 |
 | `22965ed` | Polish pass: replace Twitter with Itch.io in admin panel & backend, simplify admin.html labels, add 32x32 pixel icons for SoundCloud/Spotify & MOPTAM favicon, add OpenGraph tags, restyle Art modal button to XP Luna green, add Press Kit modal, update .env.example |
-| `59973df` | Fix Press Kit modal class (.modal-box), match Itch.io & Steam button sizes on paid games, enlarge header PLAY NOW button, add 32x32 pixel icons for Unity Asset Store, Gumroad & generic stores in Art modal |
+| `e66152f` | Fix Press Kit modal class (.modal-box), match Itch.io & Steam button sizes on paid games, enlarge header PLAY NOW button, add 32x32 pixel icons for Unity Asset Store, Gumroad & generic stores in Art modal |
+| `af26c22` | Fix Press Kit modal class (.modal-box) in index.html (previous CRLF mismatch left .modal-window unreplaced) |
 
 ### Template for Future Entries
 ```
