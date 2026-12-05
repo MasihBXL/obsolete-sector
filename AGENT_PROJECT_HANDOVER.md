@@ -428,7 +428,8 @@ Whenever working on this codebase, **any AI agent must respect the following rul
 | `611ea2d` | Test and update Discord social icon with shaded 32x32 pixel-art Clyde version |
 | `d284c8a` | Center Discord 32x32 pixel-art logo symmetrically and add ultra-subtle stepped blurple background gradient |
 | `f2baa0f` | Export and integrate user's tweaked Discord_Centered.aseprite (refined ear proportions) at 640x640 |
-| `b741d40` | Polish pass: replace Twitter with Itch.io in admin panel & backend, simplify admin.html labels, add 32x32 pixel icons for SoundCloud/Spotify & MOPTAM favicon, add OpenGraph tags, restyle Art modal button to XP Luna green, add Press Kit modal, update .env.example |
+| `22965ed` | Polish pass: replace Twitter with Itch.io in admin panel & backend, simplify admin.html labels, add 32x32 pixel icons for SoundCloud/Spotify & MOPTAM favicon, add OpenGraph tags, restyle Art modal button to XP Luna green, add Press Kit modal, update .env.example |
+| `59973df` | Fix Press Kit modal class (.modal-box), match Itch.io & Steam button sizes on paid games, enlarge header PLAY NOW button, add 32x32 pixel icons for Unity Asset Store, Gumroad & generic stores in Art modal |
 
 ### Template for Future Entries
 ```

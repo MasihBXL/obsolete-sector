@@ -1427,6 +1427,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (isFree || (game.externalLinks && (game.externalLinks.itch || game.externalLinks.itchio))) {
                 btnPageItch.href = itchUrl;
                 btnPageItch.style.display = 'flex';
+                btnPageItch.classList.toggle('itch-full-match', !isFree);
             } else {
                 btnPageItch.style.display = 'none';
             }
@@ -1842,6 +1843,26 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 if (assetBtn) {
                     assetBtn.href = art.assetSale.url;
+                    const assetIconImg = assetBtn.querySelector('img');
+                    if (assetIconImg) {
+                        const platStr = ((art.assetSale.platform || '') + ' ' + (art.assetSale.url || '')).toLowerCase();
+                        if (platStr.includes('unity')) {
+                            assetIconImg.src = '/assets/badges/store_unity.png';
+                            assetIconImg.alt = 'Unity Asset Store';
+                        } else if (platStr.includes('gumroad')) {
+                            assetIconImg.src = '/assets/badges/store_gumroad.png';
+                            assetIconImg.alt = 'Gumroad';
+                        } else if (platStr.includes('itch')) {
+                            assetIconImg.src = '/assets/badges/social_itchio.png';
+                            assetIconImg.alt = 'itch.io';
+                        } else if (platStr.includes('steam')) {
+                            assetIconImg.src = '/assets/badges/social_steam.png';
+                            assetIconImg.alt = 'Steam';
+                        } else {
+                            assetIconImg.src = '/assets/badges/store_asset.png';
+                            assetIconImg.alt = art.assetSale.platform || 'Store';
+                        }
+                    }
                 }
                 if (assetPlatform) {
                     const plat = (art.assetSale.platform || 'ITCH.IO').toUpperCase();
